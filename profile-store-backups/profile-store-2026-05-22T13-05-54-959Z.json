@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "users": {
+    "acc:acc_mpgw6x3i_3s5z42": {
+      "accountId": "ACC_MPGW6X3I_3S5Z42",
+      "nickname": "修仙者_2773",
+      "progression": {
+        "unlockedSkills": [],
+        "cardShards": {},
+        "cardLevels": {},
+        "factionUnlocks": {
+          "finance": true,
+          "food": true,
+          "delivery": true,
+          "social": false
+        },
+        "quickPack": "balanced",
+        "accountId": "acc_mpgvzuip_2v9rqgpz",
+        "characterGrowth": {
+          "li": {
+            "mastery": 48,
+            "runs": 21,
+            "wins": 6,
+            "bestKills": 82
+          },
+          "lamp": {
+            "mastery": 33,
+            "runs": 15,
+            "wins": 4,
+            "bestKills": 70
+          },
+          "hua": {
+            "mastery": 58,
+            "runs": 30,
+            "wins": 10,
+            "bestKills": 93
+          },
+          "chef": {
+            "mastery": 41,
+            "runs": 18,
+            "wins": 5,
+            "bestKills": 76
+          },
+          "door": {
+            "mastery": 76,
+            "runs": 44,
+            "wins": 15,
+            "bestKills": 120
+          },
+          "cat": {
+            "mastery": 52,
+            "runs": 27,
+            "wins": 8,
+            "bestKills": 98
+          },
+          "gossip": {
+            "mastery": 44,
+            "runs": 22,
+            "wins": 7,
+            "bestKills": 73
+          },
+          "auntie": {
+            "mastery": 74,
+            "runs": 51,
+            "wins": 18,
+            "bestKills": 131
+          }
+        },
+        "lastUpdatedAt": 1779452368138,
+        "accountXp": null,
+        "soulStones": null
+      },
+      "homeActivity": {
+        "dailyKey": "2026-05-22",
+        "weeklyKey": "2026-05-18",
+        "weeklyDeadline": 1779638400000,
+        "dailyProgress": {
+          "d1": 55,
+          "d2": 2,
+          "d3": 2,
+          "d4": 2
+        },
+        "weekly": {
+          "rule": "貧窮限制（初始金錢 0）",
+          "score": 390,
+          "target": 500,
+          "friendRank": 4,
+          "friendTotal": 12
+        },
+        "updatedAt": 1779452368137
+      },
+      "lastUpdatedAt": 1779452368138
+    }
+  }
+}

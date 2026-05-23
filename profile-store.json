@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "users": {
+    "acc:acc_mpgw6x3i_3s5z42": {
+      "accountId": "ACC_MPGW6X3I_3S5Z42",
+      "nickname": "修仙者_2773",
+      "progression": {
+        "unlockedSkills": [],
+        "cardShards": {},
+        "cardLevels": {},
+        "factionUnlocks": {
+          "finance": true,
+          "food": true,
+          "delivery": true,
+          "social": false
+        },
+        "quickPack": "balanced",
+        "accountId": "acc_mpgvzuip_2v9rqgpz",
+        "characterGrowth": {
+          "li": {
+            "mastery": 48,
+            "runs": 21,
+            "wins": 6,
+            "bestKills": 82
+          },
+          "lamp": {
+            "mastery": 33,
+            "runs": 15,
+            "wins": 4,
+            "bestKills": 70
+          },
+          "hua": {
+            "mastery": 58,
+            "runs": 30,
+            "wins": 10,
+            "bestKills": 93
+          },
+          "chef": {
+            "mastery": 41,
+            "runs": 18,
+            "wins": 5,
+            "bestKills": 76
+          },
+          "door": {
+            "mastery": 76,
+            "runs": 44,
+            "wins": 15,
+            "bestKills": 120
+          },
+          "cat": {
+            "mastery": 52,
+            "runs": 27,
+            "wins": 8,
+            "bestKills": 98
+          },
+          "gossip": {
+            "mastery": 44,
+            "runs": 22,
+            "wins": 7,
+            "bestKills": 73
+          },
+          "auntie": {
+            "mastery": 74,
+            "runs": 51,
+            "wins": 18,
+            "bestKills": 131
+          }
+        },
+        "lastUpdatedAt": 1779455095270,
+        "accountXp": null,
+        "soulStones": 164
+      },
+      "homeActivity": {
+        "dailyKey": "2026-05-22",
+        "weeklyKey": "2026-05-18",
+        "weeklyDeadline": 1779638400000,
+        "dailyProgress": {
+          "d1": 55,
+          "d2": 4,
+          "d3": 2,
+          "d4": 2
+        },
+        "weekly": {
+          "rule": "貧窮限制（初始金錢 0）",
+          "score": 420,
+          "target": 500,
+          "friendRank": 3,
+          "friendTotal": 12,
+          "seasonTarget": 120,
+          "seasonProjectPoints": 16,
+          "seasonProgress": 66,
+          "seasonMilestones": [
+            40,
+            80,
+            120
+          ]
+        },
+        "updatedAt": 1779454656806,
+        "dailyProjects": [
+          {
+            "id": "lp_normal_grind",
+            "title": "穩台長播企劃",
+            "goalType": "normalCompletions",
+            "target": 2,
+            "bonus": "穩定人氣 +10%",
+            "trait": "長播體質",
+            "seasonPoints": 16,
+            "stoneReward": 14,
+            "progress": 2,
+            "status": "done",
+            "completed": true,
+            "rewardClaimed": true
+          },
+          {
+            "id": "lp_skill_chain",
+            "title": "技能連發示範台",
+            "goalType": "activeSkillCasts",
+            "target": 10,
+            "bonus": "技能冷卻 -6%",
+            "trait": "快嘴連段",
+            "seasonPoints": 20,
+            "stoneReward": 16,
+            "progress": 0,
+            "status": "idle",
+            "completed": false,
+            "rewardClaimed": false
+          },
+          {
+            "id": "lp_skill_precision",
+            "title": "精準節奏演出",
+            "goalType": "activeSkillCasts",
+            "target": 14,
+            "bonus": "主動技能效果 +7%",
+            "trait": "節奏共振",
+            "seasonPoints": 21,
+            "stoneReward": 17,
+            "progress": 0,
+            "status": "idle",
+            "completed": false,
+            "rewardClaimed": false
+          }
+        ],
+        "traitsUnlocked": [
+          {
+            "id": "lp_normal_grind",
+            "trait": "長播體質",
+            "bonus": "穩定人氣 +10%",
+            "dayKey": "2026-05-22",
+            "unlockedAt": 1779454656806
+          }
+        ]
+      },
+      "lastUpdatedAt": 1779455095270
+    }
+  }
+}
